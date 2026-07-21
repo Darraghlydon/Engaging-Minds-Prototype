@@ -1,3 +1,4 @@
+using TMPro;
 using Unity.Cinemachine;
 using UnityEngine;
 
@@ -27,7 +28,7 @@ public class SpeechBubbleController : MonoBehaviour
             }
             case 2:
             {
-                materialRenderer.material.SetColor("_Color", Color.yellowNice);
+                materialRenderer.material.SetColor("_Color", Color.darkMagenta);
                 break;
             }
             case 3:
@@ -36,6 +37,7 @@ public class SpeechBubbleController : MonoBehaviour
                 break;
             }
         }
+        
         
         
         
